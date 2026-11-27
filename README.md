@@ -9,28 +9,44 @@
 ## Screenshots
 
 ### Split-Screen Editor & Deterministic Stage (`Minimal Light`)
-![](./docs/screenshots/01-workspace-split-screen.png)
+<kbd>
+  <img src="./docs/screenshots/01-workspace-split-screen.png" alt="Split-Screen Editor and Deterministic Stage (Minimal Light)" />
+</kbd>
 
 ### Theme Switching (`Slate Dark`) & Shiki WASM Highlighting
-![](./docs/screenshots/02-theme-slate-dark.png)
+<kbd>
+  <img src="./docs/screenshots/02-theme-slate-dark.png" alt="Theme Switching (Slate Dark) and Shiki WASM Highlighting" />
+</kbd>
 
 ### Slide Overview Grid (`G` / `O`)
-![](./docs/screenshots/03-overview-grid.png)
+<kbd>
+  <img src="./docs/screenshots/03-overview-grid.png" alt="Slide Overview Grid" />
+</kbd>
 
 ### Fullscreen Presentation Playback (`F`)
-![](./docs/screenshots/04-fullscreen-mode.png)
+<kbd>
+  <img src="./docs/screenshots/04-fullscreen-mode.png" alt="Fullscreen Presentation Playback" />
+</kbd>
 
 ### Synchronized Presenter View (`P`)
-![](./docs/screenshots/05-presenter-view.png)
+<kbd>
+  <img src="./docs/screenshots/05-presenter-view.png" alt="Synchronized Presenter View" />
+</kbd>
 
 ### Client-Side Export Pipelines (Vector PDF, Binary `.pdf`, Standalone `.html`)
-![](./docs/screenshots/06-export-modal.png)
+<kbd>
+  <img src="./docs/screenshots/06-export-modal.png" alt="Client-Side Export Pipelines Modal" />
+</kbd>
 
 ### Offline Documentation & User Manual (`/docs.html`)
-![](./docs/screenshots/07-user-manual.png)
+<kbd>
+  <img src="./docs/screenshots/07-user-manual.png" alt="Offline Documentation and User Manual" />
+</kbd>
 
 ### Mobile Responsive Layout & Touch Swipe
-![](./docs/screenshots/08-mobile-preview.png)
+<kbd>
+  <img src="./docs/screenshots/08-mobile-preview.png" alt="Mobile Responsive Layout and Touch Swipe" />
+</kbd>
 
 ---
 
