@@ -1,0 +1,87 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Markslide — Presenter View</title>
+    <meta
+      name="description"
+      content="Synchronized Markslide Presenter View displaying current slide, next slide preview, speaker notes, and presentation timer."
+    />
+    <meta name="robots" content="noindex, nofollow" />
+    <meta name="theme-color" content="#171717" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+  </head>
+  <body class="h-dvh overflow-hidden bg-[var(--color-surface-dark)] text-[var(--color-on-dark)] antialiased">
+    <div id="presenter-app" class="h-dvh flex flex-col overflow-hidden">
+      <header class="min-h-14 px-3 sm:px-5 py-2 border-b border-white/10 bg-[#111111] flex flex-wrap items-center justify-between gap-2 sm:gap-4 shrink-0">
+        <div class="flex items-center gap-2 sm:gap-3 min-w-0">
+          <span class="text-[14px] sm:text-[15px] font-semibold tracking-tight shrink-0">Markslide Presenter</span>
+          <span id="presenter-deck-title" class="hidden sm:inline text-xs text-[var(--color-on-dark-mute)] truncate"></span>
+        </div>
+
+        <div class="flex items-center gap-1.5 sm:gap-2 shrink-0">
+          <button type="button" id="presenter-prev" class="h-8 px-3 sm:px-3.5 rounded-full bg-white/10 hover:bg-white/20 text-white text-xs font-medium cursor-pointer disabled:opacity-40">
+            ← Prev
+          </button>
+          <span id="presenter-counter" class="text-xs font-mono text-[var(--color-on-dark-mute)] px-1.5 sm:px-2">
+            0 / 0
+          </span>
+          <button type="button" id="presenter-next" class="h-8 px-3 sm:px-3.5 rounded-full bg-white text-black hover:bg-neutral-200 text-xs font-medium cursor-pointer disabled:opacity-40">
+            Next →
+          </button>
+        </div>
+
+        <div class="flex items-center gap-1.5 sm:gap-2 shrink-0">
+          <span id="presenter-timer" class="text-xs sm:text-sm font-mono font-semibold tabular-nums px-1.5 sm:px-2">00:00</span>
+          <button type="button" id="presenter-timer-toggle" class="h-8 px-3 sm:px-3.5 rounded-full bg-white/10 hover:bg-white/20 text-white text-xs font-medium cursor-pointer">
+            Start
+          </button>
+          <button type="button" id="presenter-timer-reset" class="h-8 px-3 sm:px-3.5 rounded-full bg-white/10 hover:bg-white/20 text-white text-xs font-medium cursor-pointer">
+            Reset
+          </button>
+          <span id="presenter-status" class="text-xs font-mono px-2.5 py-1 rounded-full bg-white/10 text-[var(--color-on-dark-mute)]">
+            Waiting…
+          </span>
+        </div>
+      </header>
+
+      <main class="flex-1 min-h-0 grid grid-cols-1 lg:grid-cols-12 gap-3 sm:gap-4 p-3 sm:p-4 overflow-y-auto lg:overflow-hidden">
+        <section class="lg:col-span-7 flex flex-col min-h-[240px] lg:min-h-0 rounded-[var(--radius-lg)] border border-white/10 bg-[#111111] overflow-hidden">
+          <div class="h-9 px-4 border-b border-white/10 flex items-center justify-between text-xs text-[var(--color-on-dark-mute)] shrink-0">
+            <span class="font-medium text-white">Current Slide</span>
+            <span id="presenter-ratio-tag" class="font-mono">16:9</span>
+          </div>
+          <div id="presenter-current-well" class="relative flex-1 min-h-0 overflow-hidden">
+            <section id="presenter-current-stage" class="slide-stage ms-stage-card slide-theme-minimal-light"></section>
+          </div>
+        </section>
+
+        <section class="lg:col-span-5 flex flex-col min-h-0 gap-3 sm:gap-4 lg:overflow-hidden">
+          <div class="min-h-[180px] lg:flex-1 lg:min-h-0 flex flex-col rounded-[var(--radius-lg)] border border-white/10 bg-[#111111] overflow-hidden">
+            <div class="h-9 px-4 border-b border-white/10 flex items-center justify-between text-xs text-[var(--color-on-dark-mute)] shrink-0">
+              <span class="font-medium text-white">Next Slide</span>
+              <span id="presenter-next-label" class="font-mono"></span>
+            </div>
+            <div id="presenter-next-well" class="relative flex-1 min-h-0 overflow-hidden">
+              <section id="presenter-next-stage" class="slide-stage ms-stage-card slide-theme-minimal-light"></section>
+              <div id="presenter-end-notice" hidden class="absolute inset-0 flex items-center justify-center text-sm text-[var(--color-on-dark-mute)]">
+                End of Presentation
+              </div>
+            </div>
+          </div>
+
+          <div class="min-h-[160px] lg:flex-1 lg:min-h-0 flex flex-col rounded-[var(--radius-lg)] border border-white/10 bg-[#111111] overflow-hidden">
+            <div class="h-9 px-4 border-b border-white/10 flex items-center text-xs font-medium text-white shrink-0">
+              Speaker Notes
+            </div>
+            <div id="presenter-notes-body" class="flex-1 overflow-y-auto p-4 text-[15px] leading-relaxed whitespace-pre-wrap text-[var(--color-on-dark)]">
+              Waiting for slides from main window…
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+    <script type="module" src="/src/presenter.js"></script>
+  </body>
+</html>

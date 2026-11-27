@@ -1,0 +1,24 @@
+/* Theme: terminal (DESIGN.md dark terminal surface #171717 + traffic light / crisp monospace accents) */
+.slide-theme-terminal {
+  --slide-bg: #171717;
+  --slide-fg: #ffffff;
+  --slide-muted: rgba(255, 255, 255, 0.7);
+  --slide-subtle: #d4d4d4;
+  --slide-surface: #0d0d0d;
+  --slide-border: #2e2e2e;
+  --slide-accent: #27c93f;
+  --slide-font-display: 'JetBrains Mono', ui-monospace, monospace;
+  --slide-font-body: 'Inter', ui-sans-serif, system-ui, sans-serif;
+  --slide-font-mono: 'JetBrains Mono', ui-monospace, monospace;
+}
+
+.slide-theme-terminal h1::before,
+.slide-theme-terminal h2::before {
+  content: '> ';
+  color: #27c93f;
+}
+
+.slide-theme-terminal pre.shiki {
+  background-color: #0d0d0d !important;
+  border: 1px solid #2e2e2e;
+}

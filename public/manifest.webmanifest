@@ -1,0 +1,16 @@
+{
+  "name": "Markslide — Offline Markdown Slide Builder",
+  "short_name": "Markslide",
+  "description": "100% client-side, zero-server Markdown-to-Slide Deck Builder with live split-screen preview, Shiki WASM syntax highlighting, KaTeX math, presenter view, and PDF/HTML exports.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#000000",
+  "icons": [
+    {
+      "src": "/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml"
+    }
+  ]
+}

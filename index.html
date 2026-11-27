@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Markslide — Offline Markdown-to-Slide Deck Builder</title>
+    <meta
+      name="description"
+      content="100% client-side, zero-server Markdown slide deck builder. Write Markdown with live 16:9 or 4:3 preview, Shiki WASM syntax highlighting, KaTeX math, presenter view, and PDF/HTML exports—completely offline."
+    />
+    <meta
+      name="keywords"
+      content="Markslide, markdown slides, markdown presentation, offline slide builder, client-side presentation, KaTeX slides, Shiki syntax highlighting, PDF slide export, presenter view"
+    />
+    <meta name="author" content="Kholiq Fadhilah" />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#ffffff" />
+    <link rel="canonical" href="/" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/favicon.svg" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="website" />
+    <meta property="og:site_name" content="Markslide" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:title" content="Markslide — Offline Markdown-to-Slide Deck Builder" />
+    <meta
+      property="og:description"
+      content="Write Markdown on the left, present deterministic slides on the right. Zero-server, private, offline-first with Shiki WASM, KaTeX math, Presenter View, and PDF/HTML export."
+    />
+    <meta property="og:image" content="/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Markslide split-screen Markdown editor and slide preview stage" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Markslide — Offline Markdown-to-Slide Deck Builder" />
+    <meta
+      name="twitter:description"
+      content="100% client-side Markdown slide builder with live preview, Shiki WASM, KaTeX math, Presenter View, and PDF/HTML export."
+    />
+    <meta name="twitter:image" content="/og-image.png" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "SoftwareApplication",
+        "name": "Markslide",
+        "applicationCategory": "PresentationApplication",
+        "operatingSystem": "Web",
+        "description": "100% client-side, zero-server offline Markdown-to-Slide Deck Builder with live split-screen preview, Shiki WebAssembly highlighting, KaTeX math, Presenter View, and client-side PDF/HTML exports.",
+        "author": {
+          "@type": "Person",
+          "name": "Kholiq Fadhilah"
+        },
+        "codeRepository": "https://github.com/fadhilahkholiq/markslide-web",
+        "offers": {
+          "@type": "Offer",
+          "price": "0",
+          "priceCurrency": "USD"
+        }
+      }
+    </script>
+  </head>
+  <body class="h-dvh overflow-hidden bg-[var(--color-canvas)] text-[var(--color-ink)] antialiased">
+    <h1 class="sr-only">Markslide — Offline Markdown-to-Slide Deck Builder</h1>
+    <div id="app" class="h-dvh flex flex-col overflow-hidden">
+      <header id="app-toolbar"></header>
+      <div id="mobile-pane-tabs" class="md:hidden px-3 py-2 border-b border-[var(--color-hairline)] bg-[var(--color-surface-soft)] flex items-center justify-center shrink-0"></div>
+      <main id="workspace" class="flex-1 min-h-0 flex overflow-hidden">
+        <section id="editor-pane" class="min-w-0 h-full overflow-hidden"></section>
+        <div id="split-divider" class="ms-split-divider hidden md:flex" aria-label="Resize editor and preview"></div>
+        <section id="preview-pane" class="min-w-0 h-full overflow-hidden"></section>
+      </main>
+      <footer id="app-attribution" class="h-7 px-3 sm:px-4 border-t border-[var(--color-hairline)] bg-[var(--color-canvas)] flex items-center justify-between gap-2 text-[12px] text-[var(--color-body)] shrink-0">
+        <span class="truncate">Created by <span class="font-medium text-[var(--color-ink)]">Kholiq Fadhilah</span></span>
+        <a
+          href="https://github.com/fadhilahkholiq/markslide-web"
+          target="_blank"
+          rel="noopener noreferrer"
+          class="text-[var(--color-body)] hover:text-[var(--color-ink)] underline underline-offset-2 shrink-0"
+        >GitHub</a>
+      </footer>
+    </div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>

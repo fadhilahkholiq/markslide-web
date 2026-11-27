@@ -1,0 +1,18 @@
+/* Theme: slate-dark */
+.slide-theme-slate-dark {
+  --slide-bg: #0f172a;
+  --slide-fg: #f8fafc;
+  --slide-muted: #94a3b8;
+  --slide-subtle: #cbd5e1;
+  --slide-surface: #1e293b;
+  --slide-border: #334155;
+  --slide-accent: #38bdf8;
+  --slide-font-display: 'Inter', system-ui, sans-serif;
+  --slide-font-body: 'Inter', ui-sans-serif, system-ui, sans-serif;
+  --slide-font-mono: 'JetBrains Mono', ui-monospace, monospace;
+}
+
+.slide-theme-slate-dark pre.shiki {
+  background-color: #0b1120 !important;
+  border: 1px solid #334155;
+}

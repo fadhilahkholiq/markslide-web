@@ -1,0 +1,137 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Markslide Documentation &amp; User Manual</title>
+    <meta
+      name="description"
+      content="Complete user manual for Markslide: YAML frontmatter, slide directives, two-column layouts, Shiki code highlighting, KaTeX math, keyboard shortcuts, Presenter View, and PDF/HTML exports."
+    />
+    <meta
+      name="keywords"
+      content="Markslide documentation, markdown slide syntax, yaml frontmatter slides, two-column markdown slides, presenter view shortcuts, offline pdf slides"
+    />
+    <meta name="author" content="Kholiq Fadhilah" />
+    <meta name="robots" content="index, follow" />
+    <meta name="theme-color" content="#ffffff" />
+    <link rel="canonical" href="/docs.html" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="apple-touch-icon" href="/favicon.svg" />
+    <link rel="manifest" href="/manifest.webmanifest" />
+
+    <!-- Open Graph -->
+    <meta property="og:type" content="article" />
+    <meta property="og:site_name" content="Markslide" />
+    <meta property="og:locale" content="en_US" />
+    <meta property="og:title" content="Markslide Documentation &amp; User Manual" />
+    <meta
+      property="og:description"
+      content="Learn how to author, present, and export offline Markdown slide decks with Markslide."
+    />
+    <meta property="og:image" content="/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+
+    <!-- Twitter Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Markslide Documentation &amp; User Manual" />
+    <meta
+      name="twitter:description"
+      content="Complete reference for Markslide Markdown slide syntax, directives, shortcuts, and offline PDF/HTML export."
+    />
+    <meta name="twitter:image" content="/og-image.png" />
+
+    <script type="application/ld+json">
+      {
+        "@context": "https://schema.org",
+        "@type": "TechArticle",
+        "headline": "Markslide Documentation & User Manual",
+        "description": "User manual covering Markslide YAML frontmatter, slide directives, keyboard shortcuts, Presenter View, and offline export pipelines.",
+        "author": {
+          "@type": "Person",
+          "name": "Kholiq Fadhilah"
+        },
+        "isPartOf": {
+          "@type": "SoftwareApplication",
+          "name": "Markslide"
+        }
+      }
+    </script>
+  </head>
+  <body class="min-h-dvh bg-[var(--color-canvas)] text-[var(--color-ink)] antialiased">
+    <div id="docs-app" class="min-h-dvh flex flex-col">
+      <header class="sticky top-0 z-30 h-14 px-4 sm:px-6 border-b border-[var(--color-hairline)] bg-[var(--color-canvas)]/95 backdrop-blur-sm">
+        <div class="max-w-[1200px] h-full mx-auto flex items-center justify-between gap-3">
+          <div class="flex items-center gap-2.5 min-w-0">
+            <a href="/" class="text-[15px] font-semibold tracking-tight text-[var(--color-ink)] no-underline">
+              Markslide
+            </a>
+            <span class="px-2.5 py-1 rounded-full bg-[var(--color-surface-soft)] border border-[var(--color-hairline)] text-xs font-medium text-[var(--color-body)] whitespace-nowrap">
+              User Manual
+            </span>
+          </div>
+
+          <div class="flex items-center gap-2 shrink-0">
+            <input
+              id="docs-search"
+              type="search"
+              placeholder="Filter topics"
+              aria-label="Filter documentation topics"
+              class="hidden sm:block h-9 w-48 md:w-60 px-4 rounded-full bg-[var(--color-surface-soft)] border border-[var(--color-hairline)] text-[13px] text-[var(--color-ink)] placeholder:text-[var(--color-mute)] focus:outline-none focus:bg-[var(--color-canvas)] focus:ring-2 focus:ring-[var(--color-focus-ring)]"
+            />
+            <a href="/" id="docs-open-editor" class="ms-pill-btn ms-pill-btn-primary no-underline">
+              Open Editor
+            </a>
+          </div>
+        </div>
+      </header>
+
+      <div class="max-w-[1200px] w-full mx-auto px-4 sm:px-6 pt-3 sm:hidden">
+        <input
+          id="docs-search-mobile"
+          type="search"
+          placeholder="Filter topics"
+          aria-label="Filter documentation topics"
+          class="h-9 w-full px-4 rounded-full bg-[var(--color-surface-soft)] border border-[var(--color-hairline)] text-[14px] text-[var(--color-ink)] placeholder:text-[var(--color-mute)] focus:outline-none focus:bg-[var(--color-canvas)] focus:ring-2 focus:ring-[var(--color-focus-ring)]"
+        />
+      </div>
+
+      <div class="max-w-[1200px] w-full mx-auto px-4 sm:px-6 py-8 sm:py-12 flex-1 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-10">
+        <aside class="lg:col-span-3">
+          <nav aria-label="Documentation sections" class="lg:sticky lg:top-20 space-y-2">
+            <div class="text-[11px] font-semibold uppercase tracking-wider text-[var(--color-mute)] px-2">
+              Contents
+            </div>
+            <ul id="docs-toc" class="flex lg:flex-col gap-1.5 overflow-x-auto pb-2 lg:pb-0 list-none m-0 p-0"></ul>
+          </nav>
+        </aside>
+
+        <main id="docs-content" class="lg:col-span-9 min-w-0 space-y-12"></main>
+      </div>
+
+      <footer class="border-t border-[var(--color-hairline)] bg-[var(--color-canvas)]">
+        <div class="max-w-[1200px] mx-auto px-4 sm:px-6 py-8 flex flex-col sm:flex-row items-start sm:items-center justify-between gap-3 text-xs text-[var(--color-body)]">
+          <span>
+            Markslide. Created by
+            <strong class="font-medium text-[var(--color-ink)]">Kholiq Fadhilah</strong>.
+          </span>
+          <div class="flex items-center gap-4">
+            <a
+              href="https://github.com/fadhilahkholiq/markslide-web"
+              target="_blank"
+              rel="noopener noreferrer"
+              class="text-[var(--color-ink)] font-medium underline underline-offset-4"
+            >
+              GitHub
+            </a>
+            <a href="/" class="text-[var(--color-ink)] font-medium underline underline-offset-4">
+              Return to Workspace
+            </a>
+          </div>
+        </div>
+      </footer>
+    </div>
+    <script type="module" src="/src/docs.js"></script>
+  </body>
+</html>
